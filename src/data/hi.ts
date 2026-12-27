@@ -15,12 +15,11 @@ export const hi = {
 /** One thing I'm pushing on people right now. Can be anything: a song, a show, a place. */
 export const recommend = {
   kind: "song",
-  title: "One Car Hits Another",
-  by: "Panchiko, Mei Semones",
-  from: "Chimera",
-  cover: "/hi/one-car-hits-another.jpg",
-  // TODO: swap for the direct track link (Spotify → Share → Copy song link).
-  href: "https://open.spotify.com/search/One%20Car%20Hits%20Another%20Panchiko",
+  title: "slow line",
+  by: "tricot",
+  from: "爆裂トリコさん",
+  cover: "/hi/slow-line.jpg",
+  href: "https://open.spotify.com/track/4qJ2SyzlOi0ArAryviBtIv",
   cta: "listen on spotify",
 };
 
@@ -35,12 +34,12 @@ export const albums: Shelf[] = [
   { title: "In Rainbows", by: "Radiohead", cover: "/hi/in-rainbows.jpg" },
   { title: "Grace", by: "Jeff Buckley", cover: "/hi/grace.jpg" },
   { title: "Blonde", by: "Frank Ocean", cover: "/hi/blond.jpg" },
-  { title: "IGOR", by: "Tyler, The Creator", cover: "/hi/igor.jpg" },
-  { title: "Let God Sort Em Out", by: "Clipse", cover: "/hi/let-god-sort-em-out.jpg" },
+  { title: "SMILE! :D", by: "Porter Robinson", cover: "/hi/smile.jpg" },
   { title: "eureka", by: "Kinoko Teikoku", cover: "/hi/eureka.jpg" },
-  { title: "Nurture", by: "Porter Robinson", cover: "/hi/nurture.jpg" },
-  { title: "Chainsaw Man The Movie: Reze Arc", by: "Kensuke Ushio", cover: "/hi/reze-arc.jpg" },
-  { title: "Continuum", by: "John Mayer", cover: "/hi/continuum.jpg" },
+  { title: "IGOR", by: "Tyler, The Creator", cover: "/hi/igor.jpg" },
+  { title: "Vessel", by: "Twenty One Pilots", cover: "/hi/vessel.jpg" },
+  { title: "Remains", by: "東京酒吐座 (Tokyo Shoegazer)", cover: "/hi/remains.jpg" },
+  { title: "The New Abnormal", by: "The Strokes", cover: "/hi/the-new-abnormal.jpg" },
 ];
 
 export const manga: Shelf[] = [
